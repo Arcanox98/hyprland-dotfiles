@@ -1,0 +1,77 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", "Font Awesome 6 Free", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    border: none;
+    border-radius: 15px; /* Forzamos redondeado en todo por defecto */
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: transparent;
+    color: #cdd6f4;
+    border: none;
+    box-shadow: none;
+}
+
+/* Estilo para las "islas" Aesthetic Dark Purple */
+.modules-left,
+.modules-center,
+.modules-right {
+    background-color: rgba(30, 30, 46, 0.85); 
+    border: 1px solid rgba(187, 154, 247, 0.2); 
+    border-radius: 18px; /* Un poco más redondeado para suavizar */
+    padding: 2px 12px;
+    margin: 0 5px;
+}
+
+/* Eliminar fondos de widgets individuales que causan el "fade" rectangular */
+#workspaces,
+#clock,
+#cpu,
+#memory,
+#temperature,
+#network,
+#pulseaudio,
+#tray,
+#window {
+    background: transparent;
+    border-radius: 15px;
+}
+
+#workspaces button {
+    padding: 0 8px;
+    background-color: transparent;
+    color: #585b70;
+    border-radius: 12px;
+    margin: 3px 2px;
+    transition: all 0.3s cubic-bezier(.55,-0.04,.3,1.44); /* Animación más suave */
+}
+
+#workspaces button:hover {
+    background: rgba(187, 154, 247, 0.15);
+    color: #c678dd;
+}
+
+#workspaces button.active {
+    background-color: #c678dd;
+    color: #1e1e2e;
+}
+
+#clock, #cpu, #memory, #temperature, #network, #pulseaudio, #tray {
+    padding: 0 8px;
+}
+
+/* Colores Neón Púrpura/Lavanda */
+#pulseaudio { color: #f5c2e7; } 
+#network { color: #b4befe; }    
+#cpu { color: #a6e3a1; }        
+#memory { color: #c678dd; }     
+#temperature { color: #89dceb; }
+#clock { color: #bb9af7; font-weight: bold; } 
+
+#window {
+    color: #cdd6f4;
+    font-style: italic;
+    margin-left: 10px;
+    margin-right: 10px;
+}
